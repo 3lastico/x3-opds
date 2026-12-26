@@ -3,12 +3,40 @@
 
   <id>urn:x3:library</id>
   <title>X3 Library</title>
-  <updated>2026-12-24T15:51:09Z</updated>
+  <updated>2026-12-26T15:07:13Z</updated>
 
   <link
     rel="self"
     href="https://3lastico.github.io/x3-opds/index.xml"
     type="application/atom+xml;profile=opds-catalog;kind=acquisition" />
+
+  <entry>
+    <title>Daily Brief — 26 December 2026</title>
+    <id>urn:x3:daily:2026-12-26</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>X3 Daily Brief</name>
+    </author>
+    <summary type="text">Daily Brief — 26 December 2026</summary>
+    <link
+      rel="http://opds-spec.org/acquisition/open-access"
+      href="https://3lastico.github.io/x3-opds/books/daily/daily-brief-2026-12-26.epub"
+      type="application/epub+zip" />
+  </entry>
+
+  <entry>
+    <title>Daily Brief — 25 December 2026</title>
+    <id>urn:x3:daily:2026-12-25</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>X3 Daily Brief</name>
+    </author>
+    <summary type="text">Daily Brief — 25 December 2026</summary>
+    <link
+      rel="http://opds-spec.org/acquisition/open-access"
+      href="https://3lastico.github.io/x3-opds/books/daily/daily-brief-2026-12-25.epub"
+      type="application/epub+zip" />
+  </entry>
 
   <entry>
     <title>Daily Brief — 24 December 2026</title>
@@ -81,34 +109,6 @@
   </entry>
 
   <entry>
-    <title>Daily Brief — 19 December 2026</title>
-    <id>urn:x3:daily:2026-12-19</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <author>
-      <name>X3 Daily Brief</name>
-    </author>
-    <summary type="text">Daily Brief — 19 December 2026</summary>
-    <link
-      rel="http://opds-spec.org/acquisition/open-access"
-      href="https://3lastico.github.io/x3-opds/books/daily/daily-brief-2026-12-19.epub"
-      type="application/epub+zip" />
-  </entry>
-
-  <entry>
-    <title>Daily Brief — 18 December 2026</title>
-    <id>urn:x3:daily:2026-12-18</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <author>
-      <name>X3 Daily Brief</name>
-    </author>
-    <summary type="text">Daily Brief — 18 December 2026</summary>
-    <link
-      rel="http://opds-spec.org/acquisition/open-access"
-      href="https://3lastico.github.io/x3-opds/books/daily/daily-brief-2026-12-18.epub"
-      type="application/epub+zip" />
-  </entry>
-
-  <entry>
     <title>The Economist — 19 December 2026</title>
     <id>urn:x3:economist:2026-12-19</id>
     <updated>2026-12-19T00:00:00Z</updated>
@@ -118,7 +118,7 @@
     <summary type="text">The Economist — 19 December 2026</summary>
     <link
       rel="http://opds-spec.org/acquisition/open-access"
-      href="https://raw.githubusercontent.com/hehonghui/awesome-english-ebooks/master/01_economist/te_2026.12.19/TheEconomist.2026.12.19.epub"
+      href="https://raw.githubusercontent.com/hehonghui/awesome-english-ebooks/master/01_economist/te_2026.12.26/TheEconomist.2026.12.19.epub"
       type="application/epub+zip" />
   </entry>
 
